@@ -1,6 +1,7 @@
 # Disproof of Problem 11 (Conjecture 3) from Bandura & Skaskiv (2015)
 
 [![unsolved-science PR #4904](https://img.shields.io/badge/unsolved--science-PR%20%234904-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4904)
+[![Verify Lean 4](https://github.com/sntntHb/bounded-index-conjecture3-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/bounded-index-conjecture3-lean4/actions/workflows/verify.yml)
 
 Standalone, first-principles **Lean 4 (`v4.36.0`, `Init`-only, zero external imports)** formalization and Python verification of the negative resolution of **Problem 11 (Conjecture 3)** from A. I. Bandura and O. B. Skaskiv, *Open problems for entire functions of bounded index in direction*, *Matematychni Studii* **43**(1), 2015, pp. 103–109 (`FORM-20199`, DOI: `10.15330/ms.43.1.103-109`).
 
